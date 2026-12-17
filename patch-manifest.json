@@ -1,253 +1,253 @@
 {
-  "version": "0.91.31",
-  "original_sha256": "94a08a77c3c5138a365afb48e2c0cda9740dea02a14e018c26333217238b5178",
-  "patched_sha256": "05c91a3c05b185ee6947037135dbc9767a0fa9fb9388f3b91edcacf87e6c2b15",
+  "version": "0.91.824",
+  "original_sha256": "c4af018089d63bd45016545bfbd03faec4ed6f15b07185b281c2268a428b9a10",
+  "patched_sha256": "0a5ba798f48857e00c87684a68c83bfcf50fa9b5ea9de097bbc011a800d73cef",
   "patches": [
     {
-      "name": "_NavButtonsWrapperState@636394395::build",
-      "offset": 19952648,
+      "name": "_NavButtonsWrapperState@637394395::build",
+      "offset": 18984336,
       "before": "554889e54883ec08",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
       "name": "_MallPageViewState@776337619::build",
-      "offset": 20633228,
+      "offset": 19798128,
       "before": "554889e54883ec48",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_DiscoverBannerWrapperState@895008490::build",
-      "offset": 21083052,
+      "name": "_DiscoverBannerWrapperState@896008490::build",
+      "offset": 20274844,
       "before": "554889e54883ec18",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_DiscoverBannerV2State@1038080001::build",
-      "offset": 21814900,
+      "name": "_DiscoverBannerV2State@1040080001::build",
+      "offset": 21072916,
       "before": "554889e54883ec18",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_DiscoverBannerState@1039121362::build",
-      "offset": 21835900,
+      "name": "_DiscoverBannerState@1041121362::build",
+      "offset": 21094008,
       "before": "554889e54883ec18",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_DiscoveryBannerViewState@1082224735::build",
-      "offset": 22189796,
+      "name": "_DiscoveryBannerViewState@1084224735::build",
+      "offset": 21464156,
       "before": "554889e54883ec18",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_AreaBannerState@1340030745::build",
-      "offset": 23590852,
+      "name": "_AreaBannerState@1342030745::build",
+      "offset": 22940112,
       "before": "554889e54883ec18",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_DiscoveryTalkRoomBannerV2State@1357230008::build",
-      "offset": 23745728,
+      "name": "_DiscoveryTalkRoomBannerV2State@1359230008::build",
+      "offset": 23096488,
       "before": "554889e54883ec18",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_CompanionPageWrapperState@3989154030::build",
-      "offset": 25402516,
+      "name": "_CompanionPageWrapperState@3998154030::build",
+      "offset": 24894732,
       "before": "554889e54883ec10",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_CompanionPageState@3989154030::build",
-      "offset": 25404376,
+      "name": "_CompanionPageState@3998154030::build",
+      "offset": 24896592,
       "before": "554889e54883ec18",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_DailyActivityFloatingBallState@3992439497::build",
-      "offset": 25412308,
+      "name": "_DailyActivityFloatingBallState@4001439497::build",
+      "offset": 24904524,
       "before": "554889e54883ec18",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_HotRecommendAdBannerState@895008490::build",
-      "offset": 25423288,
+      "name": "_HotRecommendAdBannerState@896008490::build",
+      "offset": 24916168,
       "before": "554889e54883ec30",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_DiscoveryTalkRoomBannerWrapperV2State@4011281503::build",
-      "offset": 25436920,
+      "name": "_DiscoveryTalkRoomBannerWrapperV2State@4020281503::build",
+      "offset": 24929840,
       "before": "554889e54883ec10",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
       "name": "_MallPageV3State@776337619::build",
-      "offset": 25575128,
+      "offset": 25076604,
       "before": "554889e54883ec20",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
       "name": "BoosterPage::build",
-      "offset": 30171812,
+      "offset": 30266896,
       "before": "554889e54883ec10",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
       "name": "CouponFloatingBall::build",
-      "offset": 30392464,
+      "offset": 30487548,
       "before": "554889e54883ec30",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
       "name": "DailyActivityFloatingWindow::build",
-      "offset": 30417148,
+      "offset": 30512232,
       "before": "554889e54883ec18",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
       "name": "NavBannerWrapper::build",
-      "offset": 30943492,
-      "before": "488b4f0f493b8f37",
-      "after": "498b87dffd0000c3"
+      "offset": 31042076,
+      "before": "488b4f0f493b8ff7",
+      "after": "498b8707fe0000c3"
     },
     {
       "name": "NavBanner::build",
-      "offset": 30943532,
+      "offset": 31042116,
       "before": "554889e54883ec20",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
       "name": "SecondaryNavBar::build",
-      "offset": 30944588,
+      "offset": 31043172,
       "before": "554889e54883ec10",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
-      "name": "_DiscoveryTalkRoomLeftBanner@4321520102::build",
-      "offset": 31371196,
+      "name": "_DiscoveryTalkRoomLeftBanner@4332520102::build",
+      "offset": 31472412,
       "before": "554889e54883ec18",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
       "name": "AppBarRightArea::build",
-      "offset": 31387504,
+      "offset": 31488720,
       "before": "554889e54883ec10",
-      "after": "498b87dffd0000c3"
+      "after": "498b8707fe0000c3"
     },
     {
       "name": "AdvertisementState::get:currentLoginAdV2",
-      "offset": 19672336,
+      "offset": 18644468,
       "before": "554889e5493b6648",
       "after": "498b8680000000c3"
     },
     {
       "name": "AppSettingBarrier::get:disableTalkRoom",
-      "offset": 19706444,
+      "offset": 18680732,
       "before": "554889e54883ec08",
       "after": "498b8690000000c3"
     },
     {
       "name": "AdvertisementState::get:currentMallAdV2",
-      "offset": 19714896,
+      "offset": 18714640,
       "before": "554889e5493b6648",
       "after": "498b8680000000c3"
     },
     {
       "name": "AdvertisementState::get:needShowLoginAdV2",
-      "offset": 20038788,
+      "offset": 19073288,
       "before": "554889e5493b6648",
       "after": "498b8698000000c3"
     },
     {
       "name": "AppSettingBarrier::get:disableDailyActivity",
-      "offset": 20040660,
+      "offset": 19075160,
       "before": "554889e54883ec08",
       "after": "498b8690000000c3"
     },
     {
       "name": "AppSettingBarrier::get:disableGlobalAcceleration",
-      "offset": 24889872,
+      "offset": 24344412,
       "before": "554889e54883ec08",
       "after": "498b8690000000c3"
     },
     {
       "name": "NavBarConstant::get:topNavButtonsTotalHeight",
-      "offset": 25072220,
+      "offset": 24542976,
       "before": "f2410f10",
       "after": "0f57c0c3"
     },
     {
       "name": "AppSettingBarrier::get:showGameMatchZone",
-      "offset": 25407228,
+      "offset": 24899444,
       "before": "554889e54883ec08",
       "after": "498b8698000000c3"
     },
     {
       "name": "AppSettingBarrier::get:disableBoosterAutoUpdate",
-      "offset": 26583116,
+      "offset": 26179280,
       "before": "554889e54883ec08",
       "after": "498b8690000000c3"
     },
     {
       "name": "AppSettingBarrier::get:disableBoosterGamesUpdate",
-      "offset": 28071152,
+      "offset": 27719980,
       "before": "554889e54883ec08",
       "after": "498b8690000000c3"
     },
     {
       "name": "AppSettingBarrier::get:disableGameCoupon",
-      "offset": 30248956,
+      "offset": 30344040,
       "before": "554889e54883ec08",
       "after": "498b8690000000c3"
     },
     {
       "name": "NavState::get:isShowSecondaryNavBar",
-      "offset": 30945428,
+      "offset": 31044012,
       "before": "554889e54883ec10",
       "after": "498b8698000000c3"
     },
     {
       "name": "Do not reserve area advertisement height",
-      "offset": 25222520,
+      "offset": 24706840,
       "before": "554889e5",
       "after": "0f57c0c3"
     },
     {
       "name": "Skip advertisement request, complete normal login ad flow",
-      "offset": 27226665,
+      "offset": 26861653,
       "before": "e86e0d0000",
       "after": "e935010000"
     },
     {
       "name": "Skip mall advertisement request, emit empty list",
-      "offset": 26116659,
-      "before": "e8f4c58bff",
+      "offset": 25606599,
+      "before": "e840fb94ff",
       "after": "e9e5000000"
     },
     {
       "name": "Only system notification contribution to badge becomes zero",
-      "offset": 31375649,
+      "offset": 31476865,
       "before": "488b55e8",
       "after": "4831d290"
     },
     {
       "name": "Hide the system notification row badge only",
-      "offset": 22593921,
+      "offset": 21919209,
       "before": "488b500f",
       "after": "4831d290"
     },
     {
       "name": "Suppress companion reception promotional popup",
-      "offset": 20440117,
+      "offset": 19603465,
       "before": "488b7df048",
       "after": "e93e010000"
     },
     {
       "name": "Replace remote sponsored startup page with local chat page",
-      "offset": 28888346,
-      "before": "e80d7b61ff48898560ffffff",
-      "after": "498b8757e00200e96e0a5100"
+      "offset": 28539390,
+      "before": "e8093b68ff48898560ffffff",
+      "after": "498b87b7e30200e966025800"
     }
   ]
 }
